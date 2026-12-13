@@ -1,0 +1,39 @@
+.dc-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.dc-input-icon {
+  position: absolute;
+  left: 0.75rem;
+  color: var(--text-muted);
+  pointer-events: none;
+  display: inline-flex;
+}
+
+.dc-input,
+.dc-textarea,
+.dc-select {
+  width: 100%;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.dc-input.has-icon {
+  padding-left: 2.375rem;
+}
+
+.dc-input:focus,
+.dc-textarea:focus,
+.dc-select:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 0.1875rem var(--brand-primary-soft);
+}

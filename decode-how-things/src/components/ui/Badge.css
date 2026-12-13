@@ -1,0 +1,43 @@
+.dc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3125rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  line-height: 1.2;
+}
+
+.dc-badge-sm {
+  font-size: 0.75rem;
+  padding: 0.1875rem 0.5625rem;
+}
+
+.dc-badge-md {
+  font-size: 0.8125rem;
+  padding: 0.3125rem 0.75rem;
+}
+
+.dc-badge-default {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+
+.dc-badge-primary {
+  background: var(--brand-primary-soft);
+  color: var(--brand-primary);
+}
+
+.dc-badge-success {
+  background: var(--status-success-soft);
+  color: var(--status-success);
+}
+
+.dc-badge-warning {
+  background: var(--status-warning-soft);
+  color: var(--status-warning);
+}
+
+.dc-badge-secondary {
+  background: var(--brand-secondary-soft);
+  color: var(--brand-secondary);
+}

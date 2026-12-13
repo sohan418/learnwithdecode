@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <rect width="820" height="340" rx="14" fill="#ffffff"/>
+  <text x="410" y="34" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">How Generative AI, AI Agents &amp; Agentic AI Relate</text>
+
+  <!-- Outer: Agentic AI -->
+  <rect x="34" y="54" width="752" height="258" rx="16" fill="#eef2ff" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="58" y="82" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#4338ca">3. AGENTIC AI (Multi-Step Autonomy)</text>
+  <text x="58" y="102" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#475569">Goal planning, reflection loops, memory &amp; multi-agent orchestration</text>
+
+  <!-- Middle: AI Agent -->
+  <rect x="64" y="120" width="520" height="170" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="86" y="146" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#047857">2. AI AGENT (Model + Tools + Loop)</text>
+  <text x="86" y="165" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#334155">Calls APIs, searches databases &amp; checks observations</text>
+
+  <!-- Inner: Generative AI -->
+  <rect x="90" y="184" width="280" height="86" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="230" y="216" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#0369a1">1. GENERATIVE AI (LLM Core)</text>
+  <text x="230" y="238" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#475569">Prompt -&gt; Next-Token Output</text>
+
+  <!-- Side pill boxes -->
+  <rect x="392" y="192" width="170" height="68" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+  <text x="477" y="219" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Tools &amp; APIs</text>
+  <text x="477" y="238" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#047857">search(), sql(), code()</text>
+
+  <rect x="608" y="128" width="154" height="154" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="685" y="164" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#4338ca">Control Loops</text>
+  <text x="685" y="190" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Task Decomposition</text>
+  <text x="685" y="212" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Writer / Verifier</text>
+  <text x="685" y="234" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Human Approval</text>
+  <text x="685" y="256" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">• Stop Budgets</text>
+</svg>

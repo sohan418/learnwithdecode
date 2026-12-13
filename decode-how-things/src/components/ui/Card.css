@@ -1,0 +1,32 @@
+.dc-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  min-width: 0;
+  max-width: 100%;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.dc-card-interactive:hover {
+  border-color: var(--brand-primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-0.125rem);
+}
+
+.dc-card-header {
+  padding: 0.875rem 1rem 0.5rem;
+}
+
+.dc-card-body {
+  padding: 0 1rem 0.875rem;
+}
+
+.dc-card-body:first-child {
+  padding-top: 0.875rem;
+}
+
+.dc-card-footer {
+  padding: 0.625rem 1rem;
+  border-top: 1px solid var(--border-subtle);
+}

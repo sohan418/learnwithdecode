@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260">
+  <rect width="820" height="260" rx="14" fill="#ffffff"/>
+  <text x="410" y="34" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">STAR Storytelling Blueprint for Confident Interview Answers</text>
+  <defs>
+    <marker id="starArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect x="26" y="68" width="174" height="148" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="113" y="96" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#1d4ed8">S · Situation</text>
+  <text x="113" y="122" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">Set brief context</text>
+  <text x="113" y="142" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">in 1–2 sentences</text>
+  <text x="113" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#1e40af">~15% time</text>
+
+  <line x1="203" y1="142" x2="221" y2="142" stroke="#0f766e" stroke-width="2" marker-end="url(#starArrow)"/>
+
+  <rect x="225" y="68" width="174" height="148" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="312" y="96" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#b45309">T · Task</text>
+  <text x="312" y="122" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">Your specific goal</text>
+  <text x="312" y="142" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">or ownership role</text>
+  <text x="312" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#92400e">~15% time</text>
+
+  <line x1="402" y1="142" x2="420" y2="142" stroke="#0f766e" stroke-width="2" marker-end="url(#starArrow)"/>
+
+  <rect x="424" y="68" width="174" height="148" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="511" y="96" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#047857">A · Action</text>
+  <text x="511" y="122" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">Exact steps YOU</text>
+  <text x="511" y="142" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">took (&quot;I built...&quot;)</text>
+  <text x="511" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#065f46">~50% time</text>
+
+  <line x1="601" y1="142" x2="619" y2="142" stroke="#0f766e" stroke-width="2" marker-end="url(#starArrow)"/>
+
+  <rect x="623" y="68" width="174" height="148" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="710" y="96" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#6d28d9">R · Result</text>
+  <text x="710" y="122" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">Measurable impact</text>
+  <text x="710" y="142" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#334155">&amp; key lesson learned</text>
+  <text x="710" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#5b21b6">~20% time</text>
+</svg>

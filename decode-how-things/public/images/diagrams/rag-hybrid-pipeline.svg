@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" width="820" height="290">
+  <rect width="820" height="290" rx="14" fill="#ffffff"/>
+  <text x="410" y="34" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Production Hybrid RAG + Reranking Architecture</text>
+  <defs>
+    <marker id="ragArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <rect x="28" y="66" width="145" height="72" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="100" y="96" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">User Query</text>
+  <text x="100" y="116" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#475569">+ Chat Rewrite</text>
+
+  <line x1="173" y1="88" x2="215" y2="88" stroke="#4f46e5" stroke-width="2" marker-end="url(#ragArrow)"/>
+  <line x1="173" y1="114" x2="215" y2="178" stroke="#4f46e5" stroke-width="2" marker-end="url(#ragArrow)"/>
+
+  <rect x="223" y="56" width="180" height="66" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+  <text x="313" y="84" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#047857">Dense Vector Search</text>
+  <text x="313" y="104" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Semantic similarity (cosine)</text>
+
+  <rect x="223" y="148" width="180" height="66" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="313" y="176" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#b45309">BM25 Keyword Search</text>
+  <text x="313" y="196" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Exact IDs &amp; error codes</text>
+
+  <line x1="403" y1="88" x2="445" y2="124" stroke="#4f46e5" stroke-width="2" marker-end="url(#ragArrow)"/>
+  <line x1="403" y1="180" x2="445" y2="144" stroke="#4f46e5" stroke-width="2" marker-end="url(#ragArrow)"/>
+
+  <rect x="453" y="88" width="165" height="92" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="535" y="120" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#6d28d9">RRF + Reranker</text>
+  <text x="535" y="140" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Top 20 -&gt; Best 5 chunks</text>
+  <text x="535" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#6d28d9">Cross-Encoder score</text>
+
+  <line x1="618" y1="134" x2="652" y2="134" stroke="#4f46e5" stroke-width="2" marker-end="url(#ragArrow)"/>
+
+  <rect x="660" y="88" width="132" height="92" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="726" y="124" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#3730a3">Cited LLM</text>
+  <text x="726" y="144" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#334155">Grounded answer</text>
+  <text x="726" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#4f46e5">[source p.4]</text>
+
+  <rect x="28" y="232" width="764" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="410" y="255" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Ingestion Layer: Docs -&gt; ~500-token chunks (15% overlap) -&gt; Dual Index (Embeddings + BM25) + Metadata</text>
+</svg>

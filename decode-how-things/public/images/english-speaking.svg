@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="60" x2="800" y2="60"/>
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="640" y1="0" x2="640" y2="360"/>
+  </g>
+
+  <!-- Speech Bubble 1 -->
+  <rect x="92" y="74" width="290" height="106" rx="18" fill="#111827" stroke="#6366f1" stroke-width="2.5"/>
+  <text x="122" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">&quot;Could you share an update?&quot;</text>
+  <rect x="122" y="132" width="160" height="24" rx="12" fill="rgba(99,102,241,0.2)"/>
+  <text x="202" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#a5b4fc">Workplace Fluency</text>
+
+  <!-- Waveform bars -->
+  <g fill="url(#pill)">
+    <rect x="356" y="216" width="8" height="28" rx="4"/>
+    <rect x="372" y="198" width="8" height="64" rx="4"/>
+    <rect x="388" y="182" width="8" height="96" rx="4"/>
+    <rect x="404" y="194" width="8" height="72" rx="4"/>
+    <rect x="420" y="210" width="8" height="40" rx="4"/>
+    <rect x="436" y="200" width="8" height="60" rx="4"/>
+  </g>
+
+  <!-- Speech Bubble 2 -->
+  <rect x="430" y="96" width="286" height="106" rx="18" fill="#0f172a" stroke="#10b981" stroke-width="2.5"/>
+  <text x="458" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">&quot;Sure, here is where we stand...&quot;</text>
+  <rect x="458" y="154" width="168" height="24" rx="12" fill="rgba(16,185,129,0.2)"/>
+  <text x="542" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600" fill="#6ee7b7">Think -&gt; Speak Naturally</text>
+</svg>

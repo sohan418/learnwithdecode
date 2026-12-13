@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" width="820" height="270">
+  <rect width="820" height="270" rx="14" fill="#ffffff"/>
+  <text x="410" y="34" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Quantization VRAM Savings &amp; QLoRA Low-Rank Adapters</text>
+
+  <!-- Left: Quantization bars -->
+  <rect x="30" y="58" width="360" height="184" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="50" y="84" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#0f172a">7B Model Static Weight Size</text>
+
+  <text x="50" y="114" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#334155">FP16 (2 B/param)</text>
+  <rect x="175" y="100" width="185" height="20" rx="4" fill="#ef4444"/>
+  <text x="267" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#ffffff">~14.0 GB</text>
+
+  <text x="50" y="152" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#334155">INT8 (1 B/param)</text>
+  <rect x="175" y="138" width="94" height="20" rx="4" fill="#f59e0b"/>
+  <text x="278" y="152" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#92400e">~7.0 GB</text>
+
+  <text x="50" y="190" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#334155">4-Bit (0.5 B)</text>
+  <rect x="175" y="176" width="48" height="20" rx="4" fill="#10b981"/>
+  <text x="232" y="190" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="#047857">~3.5 GB (Fits consumer GPU)</text>
+
+  <text x="50" y="224" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748b">+ KV Cache scales separately with context length</text>
+
+  <!-- Right: QLoRA -->
+  <rect x="415" y="58" width="375" height="184" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+  <text x="602" y="84" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#3730a3">QLoRA Forward &amp; Adapter Math</text>
+
+  <rect x="442" y="106" width="136" height="92" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-dasharray="4 3"/>
+  <text x="510" y="140" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#334155">Frozen Base W</text>
+  <text x="510" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#64748b">4-bit NF4</text>
+  <text x="510" y="178" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#64748b">(No gradients)</text>
+
+  <text x="602" y="156" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#4f46e5">+</text>
+
+  <rect x="626" y="106" width="142" height="92" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="697" y="138" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#047857">Trainable LoRA</text>
+  <text x="697" y="158" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#065f46">dW = B * A</text>
+  <text x="697" y="178" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#047857">&lt; 1% parameters</text>
+
+  <text x="602" y="224" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#4338ca">Merges back into W for zero extra inference latency</text>
+</svg>
