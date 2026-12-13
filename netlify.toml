@@ -1,0 +1,8 @@
+[build]
+  command = "cd decode-how-things && npm ci && npm run build"
+  publish = "decode-how-things/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
